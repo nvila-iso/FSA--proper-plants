@@ -1,8 +1,10 @@
 import React from "react";
 import PLANTS from "../data";
 import PlantCard from "./PlantCard";
+import { useCart } from "./CartContext";
 
-export default function PlantGrid({ addCartItem }) {
+export default function PlantGrid({}) {
+  const { addCartItem } = useCart();
   return (
     <div className="plant-container">
       <h2>Plants</h2>

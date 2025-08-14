@@ -1,4 +1,7 @@
-const PlantCard = ({ plant, addCartItem }) => {
+import { useCart } from "./CartContext";
+
+const PlantCard = ({ plant }) => {
+  const { addCartItem } = useCart();
   return (
     <div className="card">
       <h1>{plant.image}</h1>

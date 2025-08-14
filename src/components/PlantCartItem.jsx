@@ -1,6 +1,8 @@
 import React from "react";
+import {useCart} from "./CartContext";
 
-export default function PlantCartItem({ item, updateQuantity }) {
+export default function PlantCartItem({ item }) {
+  const { updateQuantity } = useCart();
   return (
     <div className="cart-item">
       <p>
